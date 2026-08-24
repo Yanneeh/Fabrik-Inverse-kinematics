@@ -1,3 +1,5 @@
+
+
 **Tested on python3.11**
 
 # Fabrik inverse kinematics.
@@ -75,7 +77,7 @@ The (x, y) coördinates of the function will move the fixed base of the segments
 The margin of error will be the distance permitted between the end effector and the target. The smaller this value, the more precise the calculation will be and the more computational recources and/or time the calculation will require.
 
 ```python
-arm = FabrikSolver2D(x=0, y=0, marginOfError=0.01)
+arm = FabrikSolver2D(baseX=0, baseY=0, marginOfError=0.01)
 ```
 
 The calculation functions only work if there are segments attached. A minimum of two segments is required. The first parameter is the segments length, the second parameter is the inital angle of a segment in degrees.
